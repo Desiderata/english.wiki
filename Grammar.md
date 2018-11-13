@@ -9,5 +9,5 @@ _You **had studied** English before you moved to New York_
 Действие произошло до рассказываемого события  
 
 ### Say / Tell
-Say somehing  
-Tell to somebody   
+Say (сказать) somehing  
+Tell (рассказывать) to somebody   
