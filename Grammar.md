@@ -7,3 +7,7 @@ _You **have seen** that movie many times_
 ### Past perfect
 _You **had studied** English before you moved to New York_  
 Действие произошло до рассказываемого события  
+
+### Say / Tell
+Say somehing  
+Tell to somebody   
