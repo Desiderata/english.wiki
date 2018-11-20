@@ -11,3 +11,9 @@ _You **had studied** English before you moved to New York_
 ### Say / Tell
 Say (сказать) somehing  
 Tell (рассказывать) to somebody   
+
+### The future plans  
+will + infinitive - спонтанное решение в момент общения (promise)  
+present continues - запланированное событие на определенное время  
+might + infinitive - я еще не определился  
+going to - я определился но не согласовал  
