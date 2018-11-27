@@ -17,3 +17,9 @@ will + infinitive - спонтанное решение в момент обще
 present continues - запланированное событие на определенное время  
 might + infinitive - я еще не определился  
 going to - я определился но не согласовал  
+
+### The future prediction  
+will + infinitive - когда мы уверены о том, что мы говорим  
+be going to - когда мы имеем доказательства в настоящем  
+may / could - когда не уверены, но это возможно  
+likely + infinitive to - возможно, но маловероятно
